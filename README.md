@@ -45,7 +45,9 @@
 ### <h1 align=center> In the learning process: </h1>
 <p align="center">
   <img alt="KAYQUE-c" height="50" src="https://icongr.am/devicon/c-original.svg?size=148&color=currentColor"> 
-  <img alt="KAYQUE-Java" height="50" src="https://icongr.am/devicon/java-original.svg?size=148&color=currentColor"> 
+  <img alt="KAYQUE-Java" height="50" src="https://icongr.am/devicon/java-original.svg?size=148&color=currentColor">
+  <img alt="HTML" height="50" src="https://icongr.am/devicon/html5-original.svg?size=148&color=currentColor">
+  <img alt="CSS" height="50" src="https://icongr.am/devicon/css3-original.svg?size=148&color=currentColor"> 
   <img alt="KAYQUE-Python" height="50" src="https://icongr.am/devicon/python-original.svg?size=148&color=currentColor"> 
   <img alt="JavaScript" height="50" src="https://skillicons.dev/icons?i=js" /> 
   <img alt="React" height="50" src="https://skillicons.dev/icons?i=react" />
