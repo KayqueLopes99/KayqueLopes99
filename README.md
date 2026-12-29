@@ -44,11 +44,11 @@
 
 ### <h1 align=center> In the learning process: </h1>
 <p align="center">
-  <img alt="KAYQUE-c" height="50" src="https://icongr.am/devicon/c-original.svg?size=148&color=currentColor"> 
-  <img alt="KAYQUE-Java" height="50" src="https://icongr.am/devicon/java-original.svg?size=148&color=currentColor">
-  <img alt="HTML" height="50" src="https://icongr.am/devicon/html5-original.svg?size=148&color=currentColor">
-  <img alt="CSS" height="50" src="https://icongr.am/devicon/css3-original.svg?size=148&color=currentColor"> 
-  <img alt="KAYQUE-Python" height="50" src="https://icongr.am/devicon/python-original.svg?size=148&color=currentColor"> 
+  <img alt="KAYQUE-c" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"> 
+  <img alt="KAYQUE-Java" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+  <img alt="HTML" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+  <img alt="CSS" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> 
+  <img alt="KAYQUE-Python" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> 
   <img alt="JavaScript" height="50" src="https://skillicons.dev/icons?i=js" /> 
   <img alt="React" height="50" src="https://skillicons.dev/icons?i=react" />
   <img alt="SpringBoot" height="50" src="https://skillicons.dev/icons?i=spring" />
@@ -71,8 +71,8 @@
 ### <h1 align=center> **🚀 Git and GitHub - Logos and Tools** </h1>
 <p align="center">
   <img alt="KAYQUE-github" height="50" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-  <img alt="KAYQUE-git" height="50" src="https://icongr.am/devicon/git-original.svg?size=148&color=currentColor"> 
-  <img alt="KAYQUE-github-icon" height="50" src="https://icongr.am/devicon/github-original.svg?size=148&color=currentColor=white"> 
+  <img alt="KAYQUE-git" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"> 
+  <img alt="KAYQUE-github-icon" height="50" src="https://skillicons.dev/icons?i=github"> 
   <img alt="KAYQUE-vscode" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
   <img alt="Markdown" height="50" src="https://skillicons.dev/icons?i=md" /> 
   <img alt="KAYQUE-canva" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg">
@@ -82,13 +82,13 @@
 
 ### <h1 align=center> **Excited to Expand My Programming Skills In:** </h1>
 <p align="center"> 
-  <img alt="KAYQUE-Java" height="50" src="https://icongr.am/devicon/java-original.svg?size=148&color=currentColor"> 
-  <img alt="KAYQUE-Python" height="50" src="https://icongr.am/devicon/python-original.svg?size=148&color=currentColor"> 
-  <img alt="KAYQUE-c" height="50" src="https://icongr.am/devicon/c-original.svg?size=148&color=currentColor"> 
+  <img alt="KAYQUE-Java" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"> 
+  <img alt="KAYQUE-Python" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> 
+  <img alt="KAYQUE-c" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"> 
   <img alt="KAYQUE-go" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg">
   <img alt="Django" height="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Django.svg" />
-  <img alt="HTML" height="50" src="https://icongr.am/devicon/html5-original.svg?size=148&color=currentColor">
-  <img alt="CSS" height="50" src="https://icongr.am/devicon/css3-original.svg?size=148&color=currentColor"> 
+  <img alt="HTML" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+  <img alt="CSS" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> 
   <img alt="JavaScript" height="50" src="https://skillicons.dev/icons?i=js" /> 
   <img alt="SpringBoot" height="50" src="https://skillicons.dev/icons?i=spring" />
   <img alt="Docker" height="50" src="https://skillicons.dev/icons?i=docker" />
